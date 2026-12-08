@@ -1,0 +1,25 @@
+{
+  "name": "mcp-spain-company-directory",
+  "version": "1.0.3",
+  "description": "MCP server for Spain Company Directory on Apify: Spanish company data by name, CIF, sector, and status.",
+  "mcpServers": {
+    "mcp-spain-company-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-spain-company-directory"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
