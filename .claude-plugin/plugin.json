@@ -1,0 +1,54 @@
+{
+  "name": "mamba-spain-company-directory",
+  "displayName": "Spain Company Directory",
+  "version": "1.0.3",
+  "description": "MCP server for Spain Company Directory on Apify: Spanish company data by name, CIF, sector, and status.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/spain-company-directory",
+  "repository": "https://github.com/mambalabsdev/mcp-spain-company-directory",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "spain",
+    "company-data",
+    "cif",
+    "nif",
+    "cnae",
+    "borme",
+    "registro-mercantil",
+    "infoempresa",
+    "kyb",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/spain-company-directory",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-spain-company-directory/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-spain-company-directory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-spain-company-directory@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
