@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Look up and search Spanish companies",
     description:
-      "Look up Spanish companies by name, CIF, or infoempresa link, or search by name, sector, status, and legal form. Returns one row per company: CIF, status, legal form, registered address, website, phone, employees, CNAE and SIC activity, mercantile registry, last BORME date, revenue, net worth, net result, and officers.",
+      "Look up Spanish companies by name, CIF, or infoempresa link, or search by name, sector, status, and legal form. Returns one row per company: CIF, status, legal form, registered address, website, phone, employees, CNAE and SIC activity, mercantile registry, last BORME date, revenue, net worth, net result, net margin (net_margin_pct), return on equity (return_on_equity_pct), and officers.",
     annotations: {
       title: "Look up and search Spanish companies",
       readOnlyHint: false,
