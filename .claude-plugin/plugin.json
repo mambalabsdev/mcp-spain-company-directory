@@ -1,7 +1,7 @@
 {
   "name": "mamba-spain-company-directory",
   "displayName": "Spain Company Directory",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Spain Company Directory on Apify: Spanish company data by name, CIF, sector, and status.",
   "author": {
     "name": "Mamba Labs",
@@ -44,7 +44,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-spain-company-directory@1.0.3"
+        "@mambalabsdev/mcp-spain-company-directory@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
